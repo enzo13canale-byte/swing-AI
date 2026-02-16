@@ -1,0 +1,33 @@
+body{
+  font-family: Arial;
+  text-align:center;
+  background:#0e1117;
+  color:white;
+}
+
+video, canvas{
+  width:600px;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+button{
+  padding:12px 20px;
+  font-size:16px;
+  background:#16a34a;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+#report{
+  margin-top:20px;
+  width:70%;
+  margin-left:auto;
+  margin-right:auto;
+  text-align:left;
+  background:#1c1f26;
+  padding:15px;
+  border-radius:10px;
+}
